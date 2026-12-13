@@ -1,0 +1,21 @@
+﻿<Mod>
+
+	<Name>AnalogLink</Name>
+	<Author>EEX-slime</Author>
+	<Version>0.1.0</Version>
+
+	<Description>Analog (0-1) values for Besiege logic variables. Logic blocks can output continuous values and actuators follow them proportionally.</Description>
+
+	<Debug>false</Debug>
+
+	<MultiplayerCompatible>true</MultiplayerCompatible>
+
+	<Assemblies>
+		<Assembly path="AnalogLink.dll" />
+	</Assemblies>
+
+
+
+<!-- This value is automatically generated. Do not change it or you may break machine&level save files. -->
+<ID>8704842d-35ff-4973-9d51-55db5d3c3c75</ID>
+</Mod>

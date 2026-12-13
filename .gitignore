@@ -1,0 +1,43 @@
+# Build output
+/src/.vs/
+/src/**/bin/
+/src/**/obj/
+**/*.dll
+**/*.pdb
+*.user
+
+# Decompiled Besiege sources must never be committed, wherever they are placed
+**/decompiled/
+**/old_decompiled/
+
+# Maintainer's local notes (may contain notes derived from decompiled sources; never commit)
+/.internal-docs/
+
+# Local editor and AI agent settings
+/.vscode/
+/.vs/
+/.zed/
+/.claude/
+/.codex/
+/.agents/
+/CLAUDE.md
+/CLAUDE.local.md
+/AGENTS.override.md
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# besiege-harness:begin
+/.internal-docs/
+/CLAUDE.local.md
+/AGENTS.override.md
+/.claude/settings.local.json
+/.claude/hooks/besiege-harness.py
+/.claude/skills/besiege-harness/
+/.agents/skills/besiege-harness/
+/.codex/hooks.json
+/.codex/hooks/besiege-harness.py
+/.codex/config.toml
+# besiege-harness:end
